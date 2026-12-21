@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53f7c29ea7cfca840a916d20c83d357c, type: 3}
+  m_Name: Shotgun
+  m_EditorClassIdentifier: Assembly-CSharp::HitscanWeaponData
+  <WeaponName>k__BackingField: Shotgun
+  <SwapTime>k__BackingField: 0.5
+  <WeaponPrefab>k__BackingField: {fileID: 252407180796061588, guid: 63d9fd6dcf21c574d874c8b6be87d62b, type: 3}
+  <Crosshair>k__BackingField: {fileID: 21300000, guid: e95df3bf2fb3a0e4abb8c27ac5376ca6, type: 3}
+  <IsAuto>k__BackingField: 0
+  <Damage>k__BackingField: 10
+  <HeadshotMultiplier>k__BackingField: 2
+  <FireRate>k__BackingField: 5
+  <Range>k__BackingField: 50
+  <MagSize>k__BackingField: 15
+  <ReloadTime>k__BackingField: 2
+  <Pellets>k__BackingField: 8
+  <Spread>k__BackingField: 8
+  <CameraRecoil>k__BackingField: 5
+  <RecoilSpeed>k__BackingField: 10
+  <RecoilRecovery>k__BackingField: 5
