@@ -1,4 +1,4 @@
-# Wave-Based Arena Shooter
+# Arena Shooter with Dynamic Movement and Adaptive Scoring
 
 A first-person arena shooter prototype built with Unity 6 and C#. It combines fast, skill-based movement with wave combat and a scoring system that rewards accuracy, movement variety, and sustained play.
 
